@@ -1,0 +1,1 @@
+More information in the [readme](https://github.com/r4g3baby/SimpleScore).
