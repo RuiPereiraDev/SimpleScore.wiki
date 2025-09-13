@@ -23,4 +23,4 @@ If you are looking for something simpler, there are also a few pre-defined place
 | %player_world%           | The player's current world name                                             |
 | %player_world_online%    | The number of players online in the current player's world                  |
 | %server_online%          | The number of players online in the server                                  |
-| %server_maxplayers%      | The number of maximum players that can join the server                      |
+| %server_maxplayers%      | The maximum number of players that can join the server                      |
