@@ -1,1 +1,24 @@
-Placeholders Page
+## Placeholders
+
+> [!NOTE]
+> By default, placeholders are applied in a asynchronous task. This means that some placeholders
+> may not work as expected when interacting with APIs that aren't thread-safe.
+> You can change this behaviour by disabling the 'scoreboardTaskAsync' option in the main configuration file.
+
+SimpleScore comes with support for [PlaceholderAPI](https://www.spigotmc.org/resources/6245/), allowing you to hook into thousands of other plugins to retrieve and display their information in real time, or create a set of conditions that the player must meet to be able to see a particular scoreboard.
+
+If you are looking for something simpler, there are also a few pre-defined placeholders bundled with the plugin. These are:
+| Placeholder              | Description                                                                 |
+| -------------------------| ----------------------------------------------------------------------------|
+| %player_name%            | The player's name                                                           |
+| %player_displayname%     | The player's display name                                                   |
+| %player_uuid%            | The player's unique id                                                      |
+| %player_level%           | The player's level                                                          |
+| %player_gamemode%        | The player's current GameMode (Creative, Survival, Adventure, Spectator)    |
+| %player_health%          | The player's health rounded to the nearest integer                          |
+| %player_maxhealth%       | The player's maximum health rounded to the nearest integer                  |
+| %player_hearts%          | The player's health displayed using the "❤" symbol                         |
+| %player_world%           | The player's current world name                                             |
+| %player_world_online%    | The number of players online in the current player's world                  |
+| %server_online%          | The number of players online in the server                                  |
+| %server_maxplayers%      | The number of maximum players that can join the server                      |
