@@ -1,6 +1,6 @@
 ## WorldGuard
 
-This plugin adds a custom [WorldGuard](https://dev.bukkit.org/projects/worldguard) region flag called 'scoreboard'. You can set this flag to the name of a scoreboard or a list of scoreboard names, separated by commas, that will be used within the specified region. If a region scoreboard is set, it will override the world scoreboard.
+This plugin adds a custom [WorldGuard](https://dev.bukkit.org/projects/worldguard) region flag called 'scoreboard'. You can set this flag to the name of a scoreboard, or to a list of scoreboard names separated by commas, which will be used within the specified region. If a region scoreboard is set, it will override the world scoreboard while the player is inside the region.
 
 For example, if you have a region named 'spawn' and want to display the 'default' scoreboard, you would run the following command:
 ```kotlin
