@@ -5,7 +5,8 @@
 > may not work as expected when interacting with APIs that aren't thread-safe.
 > You can change this behaviour by disabling the 'scoreboardTaskAsync' option in the main configuration file.
 
-SimpleScore comes with support for [PlaceholderAPI](https://www.spigotmc.org/resources/6245/), allowing you to hook into thousands of other plugins to retrieve and display their information in real time, or create a set of conditions that the player must meet to be able to see a particular scoreboard.
+SimpleScore comes with support for [PlaceholderAPI](https://modrinth.com/plugin/placeholderapi), allowing you to retrieve and display information from thousands of other plugins in real time or create a set of conditions that players must meet to see a particular scoreboard.
+You can find a list of placeholders [here](https://wiki.placeholderapi.com/users/placeholder-list/).
 
 Also supports [MiniMessage](https://docs.advntr.dev/minimessage/format.html) on the newer versions of [Paper](https://papermc.io/software/paper) and [Folia](https://papermc.io/software/folia) that come with [Adventure](https://docs.advntr.dev/).
 
