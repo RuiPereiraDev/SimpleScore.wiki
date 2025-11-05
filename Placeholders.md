@@ -8,7 +8,7 @@
 SimpleScore comes with support for [PlaceholderAPI](https://modrinth.com/plugin/placeholderapi), allowing you to retrieve and display information from thousands of other plugins in real time or create a set of conditions that players must meet to see a particular scoreboard.
 You can find a list of placeholders [here](https://wiki.placeholderapi.com/users/placeholder-list/).
 
-Also supports [MiniMessage](https://docs.advntr.dev/minimessage/format.html) on the newer versions of [Paper](https://papermc.io/software/paper) and [Folia](https://papermc.io/software/folia) that come with [Adventure](https://docs.advntr.dev/).
+Also supports [MiniMessage](https://docs.papermc.io/adventure/minimessage/format/) on the newer versions of [Paper](https://papermc.io/software/paper) and [Folia](https://papermc.io/software/folia) that come with [Adventure](https://docs.papermc.io/adventure/).
 
 If you are looking for something simpler, there are also a few pre-defined placeholders bundled with the plugin. These are:
 | Placeholder              | Description                                                                 |
