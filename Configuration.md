@@ -1,5 +1,5 @@
 ### Default Configuration Files:
-Main Configuration ([main.yml](https://github.com/RuiPereiraDev/SimpleScore/blob/main/bukkit/src/main/resources/configs/main.yml))
+Main Configuration ([config.yml](https://github.com/RuiPereiraDev/SimpleScore/blob/main/bukkit/src/main/resources/configs/main.yml))
 
 Scoreboards ([scoreboards.yml](https://github.com/RuiPereiraDev/SimpleScore/blob/main/bukkit/src/main/resources/configs/scoreboards.yml))
 
