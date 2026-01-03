@@ -2,7 +2,7 @@
 
 ### Adding SimpleScore to your project
 
-#### Gradle (kotlin DSL)
+#### Gradle (Kotlin DSL)
 ```kotlin
 repositories {
     maven("https://jitpack.io") {
@@ -15,7 +15,7 @@ dependencies {
 }
 ```
 
-#### Maven
+#### Apache Maven
 ```xml
 <repositories>
     <repository>
