@@ -1,9 +1,9 @@
 ## Developer API
 
-### Adding SimpleScore to your project
+### Adding SimpleScore API to your project
 
 #### Gradle (Kotlin DSL)
-```kotlin
+```gradle
 repositories {
     maven("https://jitpack.io") {
         name = "jitpack.io"
