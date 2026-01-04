@@ -6,12 +6,12 @@
 ```kotlin
 repositories {
     maven("https://jitpack.io") {
-        name = "jitpack-repo"
+        name = "jitpack.io"
     }
 }
 
 dependencies {
-    compileOnly("dev.ruipereira.simplescore:simplescore-api:v4.2.0")
+    compileOnly("com.r4g3baby.simplescore:simplescore-api:v4.2.0")
 }
 ```
 
@@ -26,7 +26,7 @@ dependencies {
 
 <dependencies>
     <dependency>
-        <groupId>dev.ruipereira.simplescore</groupId>
+        <groupId>com.r4g3baby.simplescore</groupId>
         <artifactId>simplescore-api</artifactId>
         <version>v4.2.0</version>
         <scope>provided</scope>
