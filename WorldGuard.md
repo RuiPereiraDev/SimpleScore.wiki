@@ -1,18 +1,36 @@
-## WorldGuard
+SimpleScore integrates automatically with [WorldGuard](https://modrinth.com/plugin/worldguard) (**v6 and v7**) and registers a custom `scoreboard` region flag on load.
 
-This plugin adds a custom [WorldGuard](https://dev.bukkit.org/projects/worldguard) region flag called 'scoreboard'. You can set this flag to the name of a scoreboard, or to a list of scoreboard names separated by commas, which will be used within the specified region. If a region scoreboard is set, it will override the world scoreboard while the player is inside the region.
+## Setting Region Scoreboards
 
-For example, if you have a region named 'spawn' and want to display the 'default' scoreboard, you would run the following command:
-```kotlin
+Set the `scoreboard` flag on any WorldGuard region to the name of a scoreboard defined in `scoreboards.yml`:
+
+```text
 /rg flag spawn scoreboard default
 ```
 
-You can set multiple scoreboards by separating them with commas; the plugin will then display the first one in the list for which the player meets all of the conditions.
-```kotlin
+You can list multiple scoreboards separated by commas. SimpleScore displays the **first scoreboard in the list** whose [Conditions](Conditions) the player meets:
+
+```text
 /rg flag spawn scoreboard worldTheEnd,default
 ```
 
-You can remove the flag by omitting the scoreboards as follows:
-```kotlin
+To remove the flag and revert to the world's default scoreboard, run the command with no scoreboard value:
+
+```text
 /rg flag spawn scoreboard
 ```
+
+## Priority & Hiding Behavior
+
+SimpleScore evaluates scoreboard sources using [Priority](Developer-API#priority) levels:
+
+1. **World scoreboard (`config.yml`):** `Priority.Low`
+2. **WorldGuard region (`scoreboard` flag):** `Priority.Normal`
+3. **Forced scoreboard (`/sb force`):** `Priority.Highest`
+
+While a player is inside a region with the `scoreboard` flag set, the region entry overrides the `config.yml` world scoreboard (while still yielding to `/sb force` or higher-priority [Developer API](Developer-API) entries).
+
+> [!TIP]
+> **Hiding the scoreboard inside a region:** Because an active `scoreboard` flag registers at `Priority.Normal`, setting the flag to a non-existent name (such as `/rg flag spawn scoreboard none`)—or listing scoreboards whose conditions the player does not meet—explicitly masks the lower-priority world scoreboard while the player is inside that region.
+
+If [LuckPerms](https://modrinth.com/plugin/luckperms) is installed, permission changes automatically re-evaluate a player's region scoreboards in real time.

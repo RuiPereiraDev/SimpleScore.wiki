@@ -1,1 +1,1 @@
-More information in the [readme](https://github.com/r4g3baby/SimpleScore).
+More information on [GitHub](https://github.com/RuiPereiraDev/SimpleScore) · Need help? Join our [Discord](https://discord.gg/cJnzTDGphE) or open an [Issue](https://github.com/RuiPereiraDev/SimpleScore/issues).
